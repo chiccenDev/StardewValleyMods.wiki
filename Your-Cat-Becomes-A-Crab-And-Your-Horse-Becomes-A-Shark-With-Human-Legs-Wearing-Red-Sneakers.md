@@ -26,7 +26,7 @@ For more information about migrating from XNB to another more supported format, 
 
 ## So What Do You Need To Do?
 
-Nothing! I handled everything for you in this migration update. The manifest is complete with all dependencies, version, number, unique mod ID, Nexus update key, and your name as author. I did not include any references to myself anywhere in the mod. All you need to do is take the zip archive from the repository's _release folder, or from the Nexus message I sent you, and upload that to Nexus!
+Nothing! I handled everything for you in this migration update. The manifest is complete with all dependencies, version, number, unique mod ID, Nexus update key, and your name as author. I did not include any references to myself anywhere in the mod. All you need to do is take the zip archive from the repository's _release folder, or from the Nexus message I sent you, and upload that to Nexus! Optionally, you can also include "Generic Mod Config Menu" as an optional dependency/requirement on Nexus, as I did include the option for users to enable or disable the mod in-game.
 
 ## Credits and Notes
 
