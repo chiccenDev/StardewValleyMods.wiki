@@ -20,7 +20,7 @@ update checks           | ✘ none                               | ✓ automatic
 compatability checks    | ✘ none                               | ✓ incompatable mods are disabled before they cause problems
 mod compatability       | ✘ files can only be replaced once    | ✓ almost universal
 translation support     | ✘ difficult to translate             | ✓ built-in translation API
-game compatability      | ✘ broken by most game updates        | ✓ open-source mods are updated quickly<br>✓ SMAPI automatically reqrites many mods for compatability
+game compatability      | ✘ broken by most game updates        | ✓ open-source mods are updated quickly<br>✓ SMAPI automatically rewrites many mods for compatability
 
 For more information about migrating from XNB to another more supported format, see the dedicated page on the [Stardew Valley Wiki](https://stardewvalleywiki.com/Modding:Using_XNB_mods)
 
