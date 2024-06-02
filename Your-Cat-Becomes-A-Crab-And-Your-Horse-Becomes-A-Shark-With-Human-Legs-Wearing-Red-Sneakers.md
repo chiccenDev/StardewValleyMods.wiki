@@ -26,6 +26,6 @@ For more information about migrating from XNB to another more supported format, 
 
 ## Credits and Notes
 
-Thank you for making this mod! The content and the pure silliness of it are one of my favorite things I have ever come across in any mod community. I am making this migration update purely for you in appreciation for the work you have done, and because I want to see this silliness reach it's full potential. This update has not been published anywhere, or distributed to anyone out of respect for you and your permissions laid out on the original Nexus page. Even within this repository, it is entirely private and only viewable by me and you.
+Thank you for making this mod! The content and the pure silliness of it are one of my favorite things I have ever come across in any mod community. I am making this migration update purely for you in appreciation for the work you have done, and because I want to see this silliness reach it's full potential. This update has not been published anywhere, or distributed to anyone out of respect for you and your permissions laid out on the original Nexus page. Even within [this repository](https://github.com/chiccenFL/YCBACAYHBASWHLWRS), it is entirely private and only viewable by me and you (if you should wish to view it, please send me Github username on Nexus).
 
-And of course, this repository and any work I have done for this migration will be completely deleted without a trace upon your request. Your wish is my command!
+And of course, the repository and any work I have done for this migration will be completely deleted without a trace upon your request. Your wish is my command!
