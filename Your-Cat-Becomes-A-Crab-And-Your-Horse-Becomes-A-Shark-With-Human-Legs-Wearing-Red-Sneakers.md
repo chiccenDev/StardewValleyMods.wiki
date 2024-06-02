@@ -24,6 +24,10 @@ game compatability      | ✘ broken by most game updates        | ✓ open-sour
 
 For more information about migrating from XNB to another more supported format, see the dedicated page on the [Stardew Valley Wiki](https://stardewvalleywiki.com/Modding:Using_XNB_mods)
 
+## So What Do You Need To Do?
+
+Nothing! I handled everything for you in this migration update. The manifest is complete with all dependencies, version, number, unique mod ID, Nexus update key, and your name as author. I did not include any references to myself anywhere in the mod. All you need to do is take the zip archive from the repository's _release folder, or from the Nexus message I sent you, and upload that to Nexus!
+
 ## Credits and Notes
 
 Thank you for making this mod! The content and the pure silliness of it are one of my favorite things I have ever come across in any mod community. I am making this migration update purely for you in appreciation for the work you have done, and because I want to see this silliness reach it's full potential. This update has not been published anywhere, or distributed to anyone out of respect for you and your permissions laid out on the original Nexus page. Even within [this repository](https://github.com/chiccenFL/YCBACAYHBASWHLWRS), it is entirely private and only viewable by me and you (if you should wish to view it, please send me Github username on Nexus).
