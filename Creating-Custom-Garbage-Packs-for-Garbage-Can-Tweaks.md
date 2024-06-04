@@ -87,3 +87,56 @@ QualityModifiers        | `List` The modifiers to apply to the item's quality. C
 QualityModifierMode     | `string` How multiple `"QualityModifiers"` should be combined. Common default value is `"Stack"`.
 ModData                 | `Dictionary` Custom metadata to add to the created item's `modData` field for mod use.
 PerItemCondition        | `string` GameStateQuery. A game state query which indicates whether an item produced from the other fields should be returned. Commonly `null`.
+
+## GameStateQuery / Condition Foreword
+
+Some items only spawn given certain game state conditions. This can be having current quests active, the community center being completed, a certain cutscene having been seen, having a certain amount of hearts with an NPC, and more.
+Below, I will break down some of the common Game State Queries you can use to create conditions for producing items. You can also review more in-depth about Game State Queries on the [Stardew Valley Wiki](https://stardewvalleywiki.com/Modding:Game_state_queries).
+
+### Query Format
+
+A query consist of a comma-delimited list of conditions in the form `<type> [arguments]`. The type can be prefixed with `!` to negate it (for example, if player has NOT seen a cutscene or does NOT have a certain mount of hearts with an NPC.)
+It is important to note that queries are onconsistently case-sensitive. For safest practice is to always follow strict casing. It should also be noted that blank or null conditions are *always* true.
+
+### Argument Format
+
+Gamestate queries can take space delimited arguments. For example, `BUILDINGS_CONSTRUCTED Here "Cabins"` has two arguments: `Here` and `Cabins`.
+If you have sapced within an argument, you can use double-quotes with escape characters, or simply single-quotes.
+
+```
+// Double-quotes with escape characters  
+"Condition": "BUILDINGS_CONSTRUCTED Here \"Junimo Hut\""
+```
+
+```
+// Single quotes  
+"Condition": "BUILDINGS_CONSTRUCTED Here 'Junimo Hut'"
+```
+
+If you have experience with Content Patcher and the `When` condition, be warned: <u>GameStateQuery and Content Patcher's "When" are *not* the same.</u>
+Refer only to this guide, or [the wiki](https://stardewvalleywiki.com/Modding:Game_state_queries), for GameStateQueries.
+
+## GameStateQuery / Condition Reference
+
+I'll reiterate: you can find more info, and arguably prettier info, on [the Stardew Valley Official Wiki](https://stardewvalleywiki.com/Modding:Game_state_queries).  
+However, if you'd like to keep everything in one place, this reference should be enough. Most of this information is copy/pasted from the wiki, and sometimes slightly paraphrased.
+
+### Meta
+
+Condition       | Effect
+:--------       | :-----
+ANY `query`+    | Get whether at least one of the listed queries match, where each argument is an individual query.<br>E.g. `ANY "SEASON Winter" "SEASON Spring, DAY_OF_WEEK Friday"` is true if it is Winter or it's a Friday in Spring.
+
+### Date & Time
+
+Condition                                           | Effect
+:--------                                           | :-----
+DAY_OF_MONTH `<day>`                                | Day of the month. Can be an integer between 1-28, or `odd`/`even` to match any odd or even day. You can specify multiple values to match any of them.
+DAY_OF_WEEK `<day>`                                 | Day of the week. An integer 0-1 for Sunday through Saturday, three-letter English name (e.g. `Fri`) or full English name (e.g. `Friday`).
+DAYS_PLAYED `<min>` `[max]`                         | Whether `min` to `max` days have been played in the current save, including that current day. Mods may mess with this value.
+IS_FESTIVAL_DAY `[location context]` `[day offset]` | Whether there's a festival today, with an optional day offset (e.g. `1` for tomorrow). The `[location context]` must be `Any`, `Here`, or `Target`. Default is `Any`.
+IS_PASSIVE_FESTIVAL_OPEN `<id>`                     | Whether a [passive festival](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_passive_festivals) with the given ID is active today and the current time is within its open hours.
+IS_PASSIVE_FESTIVAL_TODAY `<id>`                    | Whether a [passive festival](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_passive_festivals) with the given ID is active today.
+SEASON `<season>`                                   | The season (`spring`, `summer`, `fall`, or `winter`). You can specify multiple values to match any of the listed values (e.g. `SEASON spring summer` for spring *or* summer).
+TIME `<min>` `[max]`                                | Whether the current time is between the specified values (default unlimited) inclusively. Specified in [26-hour time](https://stardewvalleywiki.com/Modding:Modder_Guide/Game_Fundamentals#Time_format).
+YEAR `<min>` `[max]`                                | Whether the current year is between the specific values (default unlimited) inclusively.
