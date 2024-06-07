@@ -248,7 +248,7 @@ Value               | Result
 <samp>Target</samp> | The location containing the in-game entity being edited (e.g. the machine for <samp>Data/Machines</samp> or fruit tree for <samp>Data/FruitTrees</samp>)<br>If the asset being edited isn't tied to a location, this is the location of the target player (if set), else equivalent to <samp>Here</samp>.
 *any other*         | The location ID (i.e. internal name) for the location to check.
 
-### target Player
+### Target Player
 Some conditions have a `<player>` argument. This can be one off...
 
 Value                   | Result
