@@ -19,7 +19,6 @@ This is also something I plan to remedy in the future, but for the time being al
 Garbage Packs can be named anything, so long as they are .json files.  
 This will never change, as json files are the only files that can be detected and run into the game, as the structure is necessary to translate the fields into readable object data.  
 
-
 ## Garbage Can Pack Installation Location
 
 All Garbage Packs must be installed to <samp>Stardew Valley/Mods/GarbageCanTweaks/assets/</samp>. In the future, Garbage Packs can be installed there, or like a Content Pack with the following format: <samp>Stardew Valley/Mods/[GCT] my pack</samp>, but this is not yet supported. 
@@ -39,6 +38,27 @@ Stardew Valley/  <br>
 │       ├── GarbageCanTweaks.dll  <br>
 │       └── manifest.json  <br>
 </samp>  
+
+## Garbage Pack Location By Platform
+
+### Steam
+
+1. Open Steam  
+2. Find Stardew Valley  
+3. Right click  
+4. Hover "Manage"  
+5. Click "Browse local files"  
+This will open your local Stardew Valley folder, with the <samp>Mods</samp> folder accessible there.
+
+### Windows / Xbox App
+
+1. Open the Xbox app  
+2. Find Stardew Valley  
+3. Right click  
+4. Click "Manage"  
+5. Click "Files"  
+6. Click "Browse"  
+This will open your local Stardew Valley folder, with the <samp>Mods</samp> folder accessible there.
 
 ## Garbage Can Pack Uninstallation
 
