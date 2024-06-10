@@ -1,9 +1,12 @@
 # Publishing Foreword
 
 Garbage Can Tweaks is an active project, and thus, the steps here can change. The current plans for the future account for packs that follow this guide, and thus they should be fine even when further updates do arrive.  
+
 The current method for implementing Garbage Packs is also a bit medieval, which is something I am hoping to rectify with further update. At the moment, any Garbage Packs published to Nexus must be manually downloaded 
 and installed by users.  
+
 In future updates, I intend to add support to uploading Garbage Packs that can be downloaded similarly to Content Patcher packs and automatically detected by Garbage Can Tweaks to implement. 
+
 For the time being, this is not supported and thus, this guide will tell you how to handle publishing packs, and how to inform your users how your pack must be installed.
 
 It is also important that in your published pack, you include Garbage Can Tweaks as a dependency. This can be done in the "Required Files" tab on Nexus.  
