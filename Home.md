@@ -4,3 +4,4 @@
 ### Garbage Can Tweaks  
 * [Creating a Garbage Pack](https://github.com/chiccenFL/StardewValleyMods/wiki/Creating-Custom-Garbage-Packs-for-Garbage-Can-Tweaks)
   * [Game State Queries / Conditions](https://github.com/chiccenFL/StardewValleyMods/wiki/Game-State-Queries---Conditions-for-Garbage-Packs)
+  * [Publishing Your Garbage Pack](https://github.com/chiccenFL/StardewValleyMods/wiki/Publishing-Your-Garbage-Pack)
