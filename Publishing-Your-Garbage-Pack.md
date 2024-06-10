@@ -14,8 +14,11 @@ You should also include some optional instructions or disclaimers, such as wheth
 
 ## Garbage Can Pack Requirements
 
-Garbage Packs must contain all the fields present in default.json or the default Garbage Can data from the base game. This is also something I plan to remedy in the future, but for the time being all packs must be complete. 
-Garbage Packs can be named anything, so long as they are .json files. This will never change, as json files are the only files that can be detected and run into the game, as the structure is necessary to translate the fields into readable object data.
+Garbage Packs must contain all the fields present in default.json or the default Garbage Can data from the base game.  
+This is also something I plan to remedy in the future, but for the time being all packs must be complete.  
+Garbage Packs can be named anything, so long as they are .json files.  
+This will never change, as json files are the only files that can be detected and run into the game, as the structure is necessary to translate the fields into readable object data.  
+
 
 ## Garbage Can Pack Installation Location
 
